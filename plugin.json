@@ -1,0 +1,6 @@
+{
+   "name": "test-plugin-url-http",
+   "description": "A test plugin for CCA retrieved using URL via http",
+   "skills": "skills/",
+   "agents": "agents/"
+ }
